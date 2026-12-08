@@ -5,6 +5,9 @@ import ProjectThumbnail from '../components/ProjectThumbnail.astro';
 import dashboardPreview from '../content/projects/images/toronto-dashboard-preview.png';
 import dbtDocsPreview from '../content/projects/images/toronto-dbt-docs-preview.png';
 import sourceCodePreview from '../content/projects/images/toronto-source-code-preview.png';
+import productBenchPreview from '../../public/productbench-comparison-preview.svg';
+import geoBenchmarkPreview from '../../public/geo-benchmark-preview.svg';
+import productBenchArchitecturePreview from '../../public/productbench-architecture-preview.svg';
 
 // Query the project collection rather than repeating the same details by hand.
 const projects = (await getCollection('projects')).sort(
@@ -92,6 +95,39 @@ const evidenceLinks = [
       Each resource opens separately so you can inspect the implementation, model documentation or dashboard in its full interface.
     </p>
     <p class="case-study-note"><a href={`${import.meta.env.BASE_URL}projects/${flagship.id}/`}>Read the full case study →</a></p>
+  </section>
+
+  <section class="evidence container" id="productbench" aria-labelledby="productbench-title">
+    <p class="section-label">Featured project · 02</p>
+    <h2 id="productbench-title">ProductBench — Product Research & GEO Analytics</h2>
+    <p class="project-summary">
+      An independent comparison of PostHog, Amplitude, Mixpanel and Pendo across 15 capabilities and 60 evidence-backed assessments, alongside an exploratory benchmark of how these platforms appear in AI-generated answers.
+    </p>
+    <p class="project-scope">
+      The GEO experiment compares one-repetition samples of 11 prompts across three model providers, with and without search context. Results are descriptive, not causal evidence of real-world visibility. GA4 visitor behaviour is measured separately and is not attributed to AI mentions.
+    </p>
+
+    <div class="evidence-links" aria-label="ProductBench evidence links">
+      <a class="evidence-link" href="https://gagadanalyst.github.io/geo-to-product-journey-analytics/" target="_blank" rel="noreferrer">
+        <img src={productBenchPreview.src} alt="Illustrative comparison-table preview showing PostHog, Amplitude, Mixpanel and Pendo across product capabilities. Not a website screenshot." loading="lazy" />
+        <span class="evidence-link-label">Product comparison <span aria-hidden="true">↗</span></span>
+        <span class="evidence-link-description">Evaluate four platforms across 15 capabilities and inspect supporting evidence.</span>
+      </a>
+      <a class="evidence-link" href="https://gagadanalyst.github.io/geo-to-product-journey-analytics/geo-benchmark/" target="_blank" rel="noreferrer">
+        <img src={geoBenchmarkPreview.src} alt="Illustrative GEO benchmark summary comparing vendor mentions in baseline and search-assisted responses. Not a dashboard screenshot." loading="lazy" />
+        <span class="evidence-link-label">GEO benchmark <span aria-hidden="true">↗</span></span>
+        <span class="evidence-link-description">Explore response-level vendor visibility across the two prompt conditions.</span>
+      </a>
+      <a class="evidence-link" href="https://github.com/gagadanalyst/geo-to-product-journey-analytics" target="_blank" rel="noreferrer">
+        <img src={productBenchArchitecturePreview.src} alt="Illustrative architecture showing product research and GEO prompt measurement as separate streams. Not a repository screenshot." loading="lazy" />
+        <span class="evidence-link-label">Source code <span aria-hidden="true">↗</span></span>
+        <span class="evidence-link-description">Review collection, JSONL processing, DuckDB analysis and project decisions.</span>
+      </a>
+    </div>
+    <p class="next-step-note">
+      The comparison, benchmark and source repository open separately so you can inspect each part in its full interface.
+    </p>
+    <p class="case-study-note"><a href={`${import.meta.env.BASE_URL}projects/productbench-geo-analytics/`}>Read the full case study →</a></p>
   </section>
 
   <section class="supporting-work container" aria-labelledby="supporting-title">
