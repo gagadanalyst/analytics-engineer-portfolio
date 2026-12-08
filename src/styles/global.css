@@ -48,6 +48,7 @@ h2 { font-size: clamp(1.45rem, 2.75vw, 2rem); line-height: 1.15; letter-spacing:
 .evidence-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 30px; }
 .evidence-link { display: flex; flex-direction: column; gap: 8px; min-height: 120px; overflow: hidden; border: 1px solid var(--line); background: var(--paper); padding: 0; border-radius: 8px; text-decoration: none; transition: border-color 160ms ease, transform 160ms ease; }
 .evidence-link:hover { border-color: var(--accent); transform: translateY(-2px); }
+.evidence-link > img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid var(--line); }
 .evidence-link-label { color: var(--ink); font-weight: 700; margin: 14px 16px 0; }
 .evidence-link-description { color: var(--muted); font-size: 0.87rem; line-height: 1.6; margin: 0 16px 16px; }
 .next-step-note { color: var(--muted); font-size: 0.8rem; margin-top: 18px; margin-bottom: 0; }
