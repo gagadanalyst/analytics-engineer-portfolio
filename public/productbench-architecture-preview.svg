@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img">
+<rect width="960" height="540" fill="#E3E0ED"/><rect x="44" y="38" width="872" height="464" rx="18" fill="#F8F7FA" stroke="#282B37" stroke-opacity=".16"/>
+<text x="78" y="92" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#626473">PROJECT ARCHITECTURE</text>
+<text x="78" y="144" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#282B37">Two separate measurement streams</text>
+<g stroke="#82B5AA" stroke-width="4" fill="none" stroke-linecap="round"><path d="M270 260 H390"/><path d="M570 260 H690"/><path d="M270 390 H390"/><path d="M570 390 H690"/></g>
+<g fill="#E9E7F0" stroke="#B8B4C5" stroke-width="1.5"><rect x="80" y="220" width="190" height="80" rx="12"/><rect x="390" y="220" width="180" height="80" rx="12"/><rect x="690" y="220" width="190" height="80" rx="12"/><rect x="80" y="350" width="190" height="80" rx="12"/><rect x="390" y="350" width="180" height="80" rx="12"/><rect x="690" y="350" width="190" height="80" rx="12"/></g>
+<g font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#282B37"><text x="175" y="267">Product research</text><text x="480" y="267">Astro comparison</text><text x="785" y="267">Buyer evaluation</text><text x="175" y="397">GEO prompts</text><text x="480" y="397">Python + DuckDB</text><text x="785" y="397">Published findings</text></g>
+<g font-family="Arial,sans-serif" font-size="13" text-anchor="middle" fill="#626473"><text x="175" y="286">60 assessments</text><text x="480" y="286">GA4 instrumentation</text><text x="785" y="286">Methodology</text><text x="175" y="416">Baseline / search</text><text x="480" y="416">JSONL observations</text><text x="785" y="416">11 prompts · 3 models</text></g>
+<text x="480" y="475" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#626473">Illustrative architecture · GEO responses and website behaviour are not linked</text>
+</svg>
