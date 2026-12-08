@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img">
+<rect width="960" height="540" fill="#E3E0ED"/><rect x="44" y="38" width="872" height="464" rx="18" fill="#F8F7FA" stroke="#282B37" stroke-opacity=".16"/>
+<text x="78" y="92" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#626473">GEO BENCHMARK</text>
+<text x="78" y="144" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#282B37">AI-generated product visibility</text>
+<text x="78" y="178" font-family="Arial,sans-serif" font-size="16" fill="#626473">11 prompts · 3 providers · 2 response conditions</text>
+<g font-family="Arial,sans-serif" font-size="15" fill="#282B37"><text x="80" y="248">PostHog</text><text x="80" y="308">Amplitude</text><text x="80" y="368">Mixpanel</text><text x="80" y="428">Pendo</text></g>
+<g fill="#D9D6E3"><rect x="220" y="226" width="580" height="30" rx="6"/><rect x="220" y="286" width="580" height="30" rx="6"/><rect x="220" y="346" width="580" height="30" rx="6"/><rect x="220" y="406" width="580" height="30" rx="6"/></g>
+<g fill="#82B5AA"><rect x="220" y="226" width="457" height="30" rx="6"/><rect x="220" y="286" width="580" height="30" rx="6"/><rect x="220" y="346" width="580" height="30" rx="6"/><rect x="220" y="406" width="545" height="30" rx="6"/></g>
+<g font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#282B37"><text x="820" y="247">78.8 → 93.9%</text><text x="820" y="307">100 → 100%</text><text x="820" y="367">100 → 100%</text><text x="820" y="427">81.8 → 93.9%</text></g>
+<text x="480" y="475" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#626473">Illustrative summary · One repetition per condition; descriptive, not causal</text>
+</svg>
