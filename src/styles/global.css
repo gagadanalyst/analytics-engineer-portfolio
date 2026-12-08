@@ -19,6 +19,7 @@ a { color: inherit; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 .container { width: min(var(--content-width), calc(100% - 40px)); margin-inline: auto; }
 .skip-link { position: absolute; left: -9999px; top: 0; padding: 10px; background: var(--paper); color: var(--ink); z-index: 10; }
+.skip-link:focus { left: 12px; top: 12px; }
 
 .site-header { border-bottom: 1px solid var(--line); }
 .header-inner { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
